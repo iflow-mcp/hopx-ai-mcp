@@ -1,5 +1,5 @@
 [project]
-name = "hopx-mcp"
+name = "iflow-mcp_hopx-ai-mcp"
 version = "0.2.1"
 description = "MCP tool for executing code in isolated environments using HopX"
 readme = "README.md"
@@ -11,4 +11,4 @@ dependencies = [
 ]
 
 [project.scripts]
-hopx-mcp = "hopx_mcp.server:main"
+iflow-mcp_hopx-ai-mcp = "hopx_mcp.server:main"
